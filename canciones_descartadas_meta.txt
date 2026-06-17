@@ -1,0 +1,10 @@
+indice|spotify_track_id|nombre|artista|motivo|detalle
+1|6MXUZ4VRQ41qTPWKgvHMCK|Love Hurts - Single Edit|Nazareth|larga_ruido|37592 tokens
+2|6dGnYIeXmHdcikdzNNDMm2|Here Comes The Sun - Remastered 2009|The Beatles|larga_ruido|1173 tokens
+3|34MoKBRdC9JDjcL4b4X1Ic|It's A Hard Life - Remastered 2011|Queen|larga_ruido|5058 tokens
+4|37RqEET1SYQaAcHDxDQLZY|Let 'Em In - 2014 Remaster|Wings|larga_ruido|6482 tokens
+5|1db0gbTSKdRQum8VlbNkiO|Say Say Say - Remastered 2015|Paul McCartney, Michael Jackson|larga_ruido|2878 tokens
+6|1Cfx6KBsyF0tEKbZbS4faj|Childhood - Theme from "Free Willy 2"|Michael Jackson|larga_ruido|3899 tokens
+7|0ESIjVxnDnCDaTPo6sStHm|Till There Was You - Remastered 2009|The Beatles|larga_ruido|1185 tokens
+8|1hgvykolO4kBIEozATmpyj|If I Fell - Remastered 2009|The Beatles|larga_ruido|1419 tokens
+9|3mlMpmY8oZIBFc39D9zLbh|The Long And Winding Road - Remastered 2009|The Beatles|larga_ruido|1185 tokens
