@@ -1,0 +1,27 @@
+# Python bytecode y caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv/
+
+# Salidas de pruebas locales y temporales
+prueba_transformers_jerarquico_txt/
+prueba_comparacion_rapido_normal/
+resultados_prueba_ultimas_50_canciones/
+resultados_analizador_emocional/
+
+# Bases de datos y caches locales
+*.db
+cache/
+
+# Archivos de sistema / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
